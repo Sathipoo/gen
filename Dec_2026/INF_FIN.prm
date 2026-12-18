@@ -1,0 +1,15 @@
+#USE_SECTIONS
+[GLOBAL]
+
+[INF_FIN].[mt_adyen_blackline_settlement_details]
+#run_date_format=mm/dd/yyyy
+$$run_date=
+$$header=Company Account,Merchant Account,Psp Reference,Merchant Reference,Payment Method,Creation Date,TimeZone,Type,Modification Reference,Gross Currency,Gross Debit (GC),Gross Credit (GC),Exchange Rate,Net Currency,Net Debit (NC),Net Credit (NC),Commission (NC),Markup (NC),Scheme Fees (NC),Interchange (NC),DCC Markup (NC),Payment Method Variant,Batch Number,Reserved4,Reserved5,Reserved6,Reserved7,Reserved8,Reserved9,Reserved10,Modification Merchant Reference,Booking Date,Booking Date TimeZone,AdditionalType,Store,Authorisation Code,Card Number
+$$reject_email_to=finance_ops@example.com
+$$reject_email_cc=etl_support@example.com
+$$reject_email_bcc=
+[INF_FIN].[mt_barclays_blackline_daily_transactions_report]
+#run_date_format=mm/dd/yyyy
+$$run_date=
+$$header=Wrong Section Col1,Wrong Section Col2
+
